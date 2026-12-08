@@ -1,4 +1,4 @@
-# ChromaMethyl — submission summary (no audit)
+# ChromaMethyl — submission summary
 
 Packed: 2026-12-07 on the F: portable drive.
 
