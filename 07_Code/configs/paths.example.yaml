@@ -1,0 +1,7 @@
+# Copy to paths.yaml and edit for your environment.
+project_root: /path/to/chromamethyl
+assets_dir: /path/to/assets
+fasta: /path/to/genome.fa
+fasta_fai: /path/to/genome.fa.fai
+checkpoints_dir: /path/to/checkpoints
+results_dir: /path/to/results

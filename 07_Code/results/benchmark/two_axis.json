@@ -1,0 +1,29 @@
+{
+  "M0": {
+    "mean_spearman": 0.8413731127261794,
+    "mean_n": 210401,
+    "contrast_spearman_pooled": 0.4121221219769543,
+    "contrast_n": 8164963,
+    "contrast_spearman_macro_tracks": 0.3648968710227737,
+    "tracks_used": 39,
+    "mean_mae": 0.113336481153965
+  },
+  "M3": {
+    "mean_spearman": 0.9004516782294858,
+    "mean_n": 210401,
+    "contrast_spearman_pooled": 0.5171803946858498,
+    "contrast_n": 8164963,
+    "contrast_spearman_macro_tracks": 0.4836171951996987,
+    "tracks_used": 39,
+    "mean_mae": 0.08609248697757721
+  },
+  "Melody": {
+    "mean_spearman": 0.8544915600079204,
+    "mean_n": 210401,
+    "contrast_spearman_pooled": 0.5033067295229421,
+    "contrast_n": 8164963,
+    "contrast_spearman_macro_tracks": 0.46655470091723533,
+    "tracks_used": 39,
+    "mean_mae": 0.0959164947271347
+  }
+}

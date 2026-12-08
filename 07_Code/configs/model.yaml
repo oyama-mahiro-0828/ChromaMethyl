@@ -1,0 +1,7 @@
+window_bp: 10000
+channels: 160
+dna_channels: 4
+chromatin_groups: 4
+tracks: 39
+parameters: 1541399
+chromatin_bin_bp: 100

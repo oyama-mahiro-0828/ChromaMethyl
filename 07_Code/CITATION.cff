@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use ChromaMethyl, please cite the manuscript and the archived release."
+title: "ChromaMethyl: a compact chromatin-informed model for cell-type DNA methylation"
+abstract: "A 1.54-million-parameter model that separates a sequence-encoded methylation set point from a chromatin-encoded cell-type contrast."
+authors:
+  - name: "ChromaMethyl authors"
+year: 2026
+version: "1.0.0"
+license: "MIT"
+repository-code: "https://github.com/your-lab/chromamethyl"
+keywords:
+  - DNA methylation
+  - chromatin
+  - deep learning
+  - cell-type contrast

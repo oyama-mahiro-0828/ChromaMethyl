@@ -1,0 +1,37 @@
+{
+  "format": "gse166844_gran_minus_mono_v1",
+  "pair": "Granulocytes - Monocytes",
+  "donors": 28,
+  "probes": 38994,
+  "gate": {
+    "threshold": 0.0001,
+    "n": 38994,
+    "max_abs_diff": {
+      "pred_m3_b": 0.0,
+      "pred_m3_m": 0.0,
+      "pred_m0_b": 0.0,
+      "pred_m0_m": 0.0
+    },
+    "passed": true
+  },
+  "M3": {
+    "mean_spearman": 0.07492643336515152,
+    "mean_direction": 0.5085159621626771,
+    "mean_mae": 0.038663321963528986
+  },
+  "M0": {
+    "mean_spearman": 0.02155582676623304,
+    "mean_direction": 0.4898262736391679,
+    "mean_mae": 0.03800597557620287
+  },
+  "delta_spearman": 0.0533706065989185,
+  "delta_ci95": [
+    0.042287183348508776,
+    0.06545939460624582
+  ],
+  "donors_positive_delta": 28,
+  "bootstrap": {
+    "n": 2000,
+    "unit": "donor + 1-Mb block"
+  }
+}

@@ -1,0 +1,13 @@
+dataset	accession	assay	role	url
+GSE186458	GSE186458	WGBS and chromatin tracks	Training atlas	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE186458
+GSE166844	GSE166844	EPIC array	External sorted B/monocyte	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE166844
+GSE110554	GSE110554	EPIC array	External sorted B/monocyte	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE110554
+Zenodo 18656854	18656854	WGBS	sorted pancreatic alpha/beta	https://doi.org/10.5281/zenodo.18656854
+GSE320262	GSE320262	WGBS	ARID1A perturbation	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE320262
+GSE320258	GSE320258	ATAC-seq	ARID1A perturbation	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE320258
+GSE320261	GSE320261	CUT&Tag	ARID1A perturbation	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE320261
+GSE48472	GSE48472	450K array	liver/pancreas breadth	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE48472
+GSE68456	GSE68456	450K array	cord-blood supplementary	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE68456
+GSE251848	GSE251848	WGBS/ATAC	HELLS perturbation, negative	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE251848
+GSE250465	GSE250465	ATAC-seq	HELLS perturbation, negative	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE250465
+BLUEPRINT EGAD00001005199	EGAD00001005199	hQTL/meQTL	controlled access; not redistributed	https://ega-archive.org/datasets/EGAD00001005199

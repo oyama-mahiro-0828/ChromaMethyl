@@ -1,0 +1,32 @@
+{
+  "n": 5000,
+  "strata": [
+    {
+      "group": "accessibility_lost",
+      "n_treated": 250,
+      "n_controls": 1189,
+      "treated_obs": -0.014532515959751873,
+      "control_obs": -0.013818726748219764,
+      "obs_effect": -0.0007137892115321089,
+      "treated_pred": 0.009329319953918457,
+      "control_pred": -0.0008138881023437463,
+      "pred_effect": 0.010143208056262204,
+      "treated_k27": -0.0033709257352165876,
+      "control_k27": -0.0031315362898861896
+    },
+    {
+      "group": "accessibility_gained",
+      "n_treated": 250,
+      "n_controls": 1242,
+      "treated_obs": -0.012219720342594314,
+      "control_obs": -0.010032653949118071,
+      "obs_effect": -0.0021870663934762426,
+      "treated_pred": -0.012699588894844056,
+      "control_pred": -0.00010887055917254593,
+      "pred_effect": -0.01259071833567151,
+      "treated_k27": 0.01901179954991676,
+      "control_k27": 0.006392950840157887
+    }
+  ],
+  "overall_pred_obs_rho": 0.11263011009321994
+}

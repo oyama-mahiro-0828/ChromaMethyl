@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.pt
+*.npz
+*.npy
+*.tar.gz
+*.zip
+*.bigWig
+*.bw
