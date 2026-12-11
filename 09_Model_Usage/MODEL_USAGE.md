@@ -1,3 +1,7 @@
+## Colab quickstart
+
+[Open ChromaMethyl_Quickstart.ipynb in Colab](https://colab.research.google.com/github/oyama-mahiro-0828/ChromaMethyl/blob/main/09_Model_Usage/ChromaMethyl_Quickstart.ipynb)
+
 # ChromaMethyl Model Usage
 
 ## Released Checkpoints
